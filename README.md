@@ -39,6 +39,9 @@ DataHarvest is a Python-based web data extraction and monitoring platform design
 - Scrapy
 - HTTPX
 
+**Testing**
+- Pytest
+
 ## Project Structure
 
 ```text
@@ -53,18 +56,29 @@ DataHarvest/
 │   │   ├── services/
 │   │   └── main.py
 │   │
-│   ├── dataharvest.db
 │   ├── requirements.txt
 │   └── venv/
 │
 ├── data/
 ├── docs/
+│   ├── architecture.md
+│   ├── api_documentation.md
+│   └── test_results.md
+│
 ├── frontend/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
 │
+├── screenshots/
 ├── tests/
+│   ├── test_change_detector.py
+│   ├── test_data_quality.py
+│   ├── test_duplicate_detector.py
+│   └── test_scheduler.py
+│
+├── pytest.ini
+├── .gitignore
 └── README.md
 ```
 
@@ -164,9 +178,63 @@ The dashboard displays:
 | GET | `/crawler-runs/export/json` | Export crawler history as JSON |
 | GET | `/proxy-status` | View proxy configuration status |
 
-## Testing Results
+## Testing
 
-The implemented features have been tested through API requests and the Swagger UI.
+DataHarvest uses both manual and automated testing to verify the implemented features.
+
+### Manual Testing
+
+Manual testing was performed using Swagger UI, API requests, and the frontend dashboard.
+
+A total of 22 manual test cases were documented and passed.
+
+### Automated Testing
+
+Automated testing was implemented using Pytest.
+
+Four test files cover:
+
+| Test File | Test Coverage | Tests |
+|---|---|---:|
+| `test_change_detector.py` | Content change detection | 5 |
+| `test_data_quality.py` | Data quality validation | 6 |
+| `test_duplicate_detector.py` | Duplicate URL detection | 2 |
+| `test_scheduler.py` | Crawler scheduling | 3 |
+| **Total** | | **16** |
+
+### Running Automated Tests
+
+From the project root directory, activate the backend virtual environment:
+
+```powershell
+.\backend\venv\Scripts\Activate.ps1
+```
+
+Install Pytest if it is not already installed:
+
+```bash
+pip install pytest
+```
+
+Run the complete test suite:
+
+```bash
+python -m pytest -v
+```
+
+### Latest Test Results
+
+```text
+16 passed in 1.68s
+```
+
+| Testing Type | Total Tests | Passed | Failed |
+|---|---:|---:|---:|
+| Manual Testing | 22 | 22 | 0 |
+| Automated Testing | 16 | 16 | 0 |
+| **Overall** | **38** | **38** | **0** |
+
+### Observed Dashboard Results
 
 Latest recorded dashboard test results:
 
@@ -177,6 +245,8 @@ Latest recorded dashboard test results:
 - Recorded bandwidth: 0.0633 MB
 
 These values represent the test results at the time of documentation and may change as additional crawler jobs execute.
+
+For detailed test cases and results, see `docs/test_results.md`.
 
 ## Notes
 

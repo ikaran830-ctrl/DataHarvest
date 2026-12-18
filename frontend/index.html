@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataHarvest | Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>DataHarvest</h1>
+        <p>Web Data Extraction & Monitoring Platform</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Admin Dashboard</h2>
+            <p>Monitor your crawler activities and system performance.</p>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="card">
+                <h3>Total Runs</h3>
+                <p id="totalRuns">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Successful Runs</h3>
+                <p id="successfulRuns">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Failed Runs</h3>
+                <p id="failedRuns">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Success Rate</h3>
+                <p id="successRate">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Bandwidth Used</h3>
+                <p id="bandwidth">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Proxy Status</h3>
+                <p id="proxyStatus">Loading...</p>
+            </div>
+
+        </section>
+
+        <section class="panel">
+            <h2>Scheduled Crawlers</h2>
+            <div id="scheduledJobs">Loading scheduled crawlers...</div>
+        </section>
+
+        <section class="panel">
+            <h2>Recent Crawler Runs</h2>
+            <div id="recentRuns">Loading crawler history...</div>
+        </section>
+
+        <button onclick="loadDashboard()">Refresh Dashboard</button>
+
+    </main>
+
+    <footer>
+        <p>DataHarvest Admin Dashboard | Version 1.0</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

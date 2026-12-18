@@ -157,6 +157,26 @@ The dashboard displays:
 - Scheduled crawlers
 - Recent crawler activity
 
+## Project Screenshots
+
+### Admin Dashboard
+![DataHarvest Dashboard](screenshots/dashboard.png)
+
+### API Documentation
+![API Documentation](screenshots/api-documentation.png)
+
+### Web Extraction Result
+![Extraction Result](screenshots/extraction-result.png)
+
+### Scheduled Crawlers
+![Scheduled Crawlers](screenshots/scheduled-crawlers.png)
+
+### Crawler Statistics
+![Crawler Statistics](screenshots/crawler-statistics.png)
+
+### Extraction History
+![Extraction History](screenshots/extraction-history.png)
+
 ## Main API Endpoints
 
 | Method | Endpoint | Description |

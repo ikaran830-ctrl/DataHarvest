@@ -44,7 +44,6 @@ DataHarvest is a Python-based web data extraction and monitoring platform design
 
 ## Project Structure
 
-```text
 DataHarvest/
 │
 ├── backend/
@@ -56,8 +55,7 @@ DataHarvest/
 │   │   ├── services/
 │   │   └── main.py
 │   │
-│   ├── requirements.txt
-│   └── venv/
+│   └── requirements.txt
 │
 ├── data/
 ├── docs/
@@ -80,7 +78,6 @@ DataHarvest/
 ├── pytest.ini
 ├── .gitignore
 └── README.md
-```
 
 ## Installation and Setup
 
@@ -258,11 +255,11 @@ python -m pytest -v
 
 Latest recorded dashboard test results:
 
-- Total crawler runs: 22
-- Successful runs: 22
+- Total crawler runs: 46
+- Successful runs: 46
 - Failed runs: 0
 - Success rate: 100%
-- Recorded bandwidth: 0.0633 MB
+- Recorded bandwidth: 0.3165 MB
 
 These values represent the test results at the time of documentation and may change as additional crawler jobs execute.
 
